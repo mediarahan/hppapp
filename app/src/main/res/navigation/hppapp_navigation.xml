@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/hppapp_navigation"
+    app:startDestination="@id/kasirFragment">
+
+    <fragment
+        android:id="@+id/bahanBakuFragment"
+        android:name="com.novach.hppapp.fragments.BahanBakuFragment"
+        android:label="fragment_bahan_baku"
+        tools:layout="@layout/fragment_bahan_baku" >
+        <action
+            android:id="@+id/action_bahanBakuFragment_to_hppFragment"
+            app:destination="@id/hppFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/balikModalFragment"
+        android:name="com.novach.hppapp.fragments.balikmodal.BalikModalFragment"
+        android:label="fragment_balik_modal"
+        tools:layout="@layout/fragment_balik_modal" >
+        <action
+            android:id="@+id/action_balikModalFragment_to_kasirFragment"
+            app:destination="@id/kasirFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/hppFragment"
+        android:name="com.novach.hppapp.fragments.HppFragment"
+        android:label="fragment_hpp"
+        tools:layout="@layout/fragment_hpp" >
+        <action
+            android:id="@+id/action_hppFragment_to_balikModalFragment"
+            app:destination="@id/balikModalFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/kasirFragment"
+        android:name="com.novach.hppapp.fragments.kasir.KasirFragment"
+        android:label="fragment_kasir"
+        tools:layout="@layout/fragment_kasir" >
+        <action
+            android:id="@+id/action_kasirFragment_to_bahanBakuFragment"
+            app:destination="@id/bahanBakuFragment" />
+    </fragment>
+</navigation>
